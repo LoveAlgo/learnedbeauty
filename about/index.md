@@ -72,4 +72,6 @@ His work unfolds across several interlinked projects exploring:
 - urban planning ([Geneva 2061](https://geneve2061.ch/en/))
 - holistic health ([Healfi](https://healfi.me))
 
+You can find an overview of all these projects on Henrik's [personal website](https://henrikhillerstrom.com).
+
 Learned Beauty is both a living research field and an educational platform. Private work informs the writing. Writing informs the work.
